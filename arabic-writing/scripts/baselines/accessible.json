@@ -1,0 +1,17 @@
+{
+  "kind": "target",
+  "label": "accessible fuṣḥā (الفصحى الميسّرة) — register targets from accessible-fusha.md §3, not a native corpus",
+  "metrics": {
+    "sent_len_mean":           {"p10": 12,  "p90": 18},
+    "sent_len_max":            {"p10": 0,   "p90": 30},
+    "pct_sent_over_30w":       {"p10": 0,   "p90": 0},
+    "pct_sent_over_25w":       {"p10": 10,  "p90": 40},
+    "pct_sent_under_10w":      {"p10": 0,   "p90": 35},
+    "sents_per_para_mean":     {"p10": 1.0, "p90": 2.0},
+    "heavy_connective_per_1k": {"p10": 0,   "p90": 2.6},
+    "delete_list_per_1k":      {"p10": 0,   "p90": 0},
+    "analytic_passive_per_1k": {"p10": 0,   "p90": 1.0},
+    "existential_per_1k":      {"p10": 0,   "p90": 3.3},
+    "analytic_adverb_per_1k":  {"p10": 0,   "p90": 10.0}
+  }
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Specimen: <project></title>
+<!--
+  Every component row from concept.md §5, working: real :hover and :focus-visible CSS,
+  light and dark, and reduced motion. Keep each data-row attribute exactly as written.
+  Forced states for screenshots: mirror :hover rules with .is-hover and :focus-visible with .is-focus.
+  Motion: write reduced-motion rules for both @media (prefers-reduced-motion: reduce) and [data-motion="reduce"].
+  The :root custom properties here seed the build's tokens.
+-->
+<style>
+  :root {
+    color-scheme: light dark;
+    --paper: oklch(96% 0.005 90);
+    --ink: oklch(22% 0.01 90);
+    --accent: oklch(45% 0.12 40);
+    --font-display: system-ui, sans-serif;
+    --font-body: system-ui, sans-serif;
+  }
+  :root[data-theme="dark"] { --paper: oklch(18% 0.005 90); --ink: oklch(92% 0.005 90); --accent: oklch(75% 0.1 40); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 var(--font-body); }
+  .toolbar { position: sticky; inset-block-start: 0; display: flex; gap: .75rem; padding: .75rem clamp(16px, 4vw, 64px); background: var(--paper); border-block-end: 1px solid color-mix(in oklch, var(--ink) 15%, transparent); z-index: 1; }
+  .toolbar button { font: inherit; min-block-size: 44px; padding-inline: 1rem; }
+  [data-row] { padding: 2.5rem clamp(16px, 4vw, 64px); border-block-end: 1px solid color-mix(in oklch, var(--ink) 12%, transparent); }
+  [data-row] > h2 { font: 600 .8rem/1.2 var(--font-body); letter-spacing: .06em; text-transform: uppercase; margin: 0 0 1.25rem; opacity: .7; }
+</style>
+<script>
+  const params = new URLSearchParams(location.search);
+  if (params.get('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+  if (params.get('motion') === 'reduce') document.documentElement.dataset.motion = 'reduce';
+</script>
+</head>
+<body>
+<div class="toolbar">
+  <button type="button" data-toggle="theme" aria-pressed="false">Dark theme</button>
+  <button type="button" data-toggle="motion" aria-pressed="false">Reduce motion</button>
+</div>
+<main>
+  <section data-row="text-link"><h2>text-link</h2></section>
+  <section data-row="standalone-link"><h2>standalone-link</h2></section>
+  <section data-row="button-primary"><h2>button-primary</h2></section>
+  <section data-row="button-secondary"><h2>button-secondary</h2></section>
+  <section data-row="nav"><h2>nav</h2></section>
+  <section data-row="heading"><h2>heading</h2></section>
+  <section data-row="list"><h2>list</h2></section>
+  <section data-row="steps"><h2>steps</h2></section>
+  <section data-row="numbers"><h2>numbers</h2></section>
+  <section data-row="form-field"><h2>form-field</h2></section>
+  <section data-row="icons"><h2>icons</h2></section>
+  <section data-row="section-break"><h2>section-break</h2></section>
+  <section data-row="quote"><h2>quote</h2></section>
+  <section data-row="image-frame"><h2>image-frame</h2></section>
+  <section data-row="focus"><h2>focus</h2></section>
+  <section data-row="states"><h2>states</h2></section>
+  <section data-row="not-found"><h2>not-found</h2></section>
+  <section data-row="page-loading"><h2>page-loading</h2></section>
+  <section data-row="page-transition"><h2>page-transition</h2></section>
+  <section data-row="motion"><h2>motion</h2></section>
+  <section data-row="footer"><h2>footer</h2></section>
+</main>
+<script>
+  for (const btn of document.querySelectorAll('[data-toggle]')) {
+    const key = btn.dataset.toggle;
+    const on = key === 'theme' ? 'dark' : 'reduce';
+    const sync = () => btn.setAttribute('aria-pressed', String(document.documentElement.dataset[key] === on));
+    sync();
+    btn.addEventListener('click', () => {
+      const root = document.documentElement;
+      if (root.dataset[key] === on) delete root.dataset[key]; else root.dataset[key] = on;
+      sync();
+    });
+  }
+</script>
+</body>
+</html>

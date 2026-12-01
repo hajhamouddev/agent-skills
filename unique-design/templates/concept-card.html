@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept {{LETTER}}: {{NAME}}</title>
+<!--
+  Concept card. Keep the five data-slot regions, in this order, and keep their roles.
+  Style everything inside them from the concept: palette, type, marks, motion.
+  Forced states: write every :hover rule as `a:hover, a.is-hover` (and the same for buttons)
+  so the side-by-side rest/hover pair renders in a screenshot.
+  Fonts: Google Fonts <link> or system fonts. No other external requests. Text contrast ≥ 4.5:1.
+-->
+<style>
+  :root {
+    color-scheme: light dark;
+    --paper: oklch(96% 0.005 90);
+    --ink: oklch(22% 0.01 90);
+    --accent: oklch(45% 0.12 40);
+    --font-display: system-ui, sans-serif;
+    --font-body: system-ui, sans-serif;
+  }
+  :root[data-theme="dark"] { --paper: oklch(18% 0.005 90); --ink: oklch(92% 0.005 90); --accent: oklch(75% 0.1 40); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 var(--font-body); }
+  [data-slot] { padding-inline: clamp(16px, 4vw, 64px); }
+  [data-slot="hero"] { min-block-size: 100svh; display: grid; align-content: center; }
+  [data-slot="hero"] h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 6vw, 4.5rem); line-height: 1.05; margin: 0; max-inline-size: 16ch; }
+  .pair { display: flex; flex-wrap: wrap; gap: 2.5rem; padding-block: 3rem; border-block-start: 1px solid color-mix(in oklch, var(--ink) 15%, transparent); }
+  .pair figure { margin: 0; }
+  figcaption { font-size: .8rem; opacity: .75; margin-block-start: .5rem; }
+  [data-slot="caption"] { padding-block: 3rem; font-size: .9rem; }
+  [data-slot="caption"] table { border-collapse: collapse; inline-size: 100%; }
+  [data-slot="caption"] th, [data-slot="caption"] td { text-align: start; vertical-align: top; padding: .4rem .6rem; border-block-end: 1px solid color-mix(in oklch, var(--ink) 15%, transparent); }
+</style>
+<script>
+  if (new URLSearchParams(location.search).get('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+</script>
+</head>
+<body>
+<header data-slot="hero">
+  <!-- The first screen. Carries the signature: the most characteristic thing in the client's world. -->
+  <h1>{{HEADLINE}}</h1>
+</header>
+
+<section data-slot="link" class="pair" aria-label="Link">
+  <figure><p>Read <a href="#" class="is-rest">{{LINK_TEXT}}</a> before you decide.</p><figcaption>Link at rest</figcaption></figure>
+  <figure><p>Read <a href="#" class="is-hover">{{LINK_TEXT}}</a> before you decide.</p><figcaption>Link on hover</figcaption></figure>
+</section>
+
+<section data-slot="button" class="pair" aria-label="Primary button">
+  <figure><button type="button" class="is-rest">{{BUTTON_TEXT}}</button><figcaption>Button at rest</figcaption></figure>
+  <figure><button type="button" class="is-hover">{{BUTTON_TEXT}}</button><figcaption>Button on hover</figcaption></figure>
+</section>
+
+<section data-slot="figure" class="pair" aria-label="A number or a list in this concept">
+  <!-- One real number (or a short list) from the client facts, drawn in this concept's marks. -->
+</section>
+
+<footer data-slot="caption">
+  <h2>{{NAME}}</h2>
+  <p><!-- One-sentence thesis. --></p>
+  <table>
+    <thead><tr><th>Motif</th><th>What it shows</th><th>Source</th></tr></thead>
+    <tbody><!-- one row per motif --></tbody>
+  </table>
+  <p><!-- Palette and type, and where each comes from in the concept. --></p>
+</footer>
+</body>
+</html>

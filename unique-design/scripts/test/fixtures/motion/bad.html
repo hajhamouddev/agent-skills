@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Planted motion faults</title>
+<!-- Every fault motion.mjs should report: 2 endless loops, a layout-property transition that is too long and
+     eases in on a pointer target, transition: all, an idle requestAnimationFrame loop, and 2 animations
+     that still move under prefers-reduced-motion. -->
+<style>body{margin:0;font:18px/1.6 system-ui;padding:40px} .spin{width:60px;height:60px;background:#a33;animation:spin 2s linear infinite} @keyframes spin{to{transform:rotate(360deg)}}
+.card{width:240px;padding:20px;border:2px solid #333;cursor:pointer;transition:width .6s ease-in} .card:hover{width:320px}
+button{transition:all .2s} .drift{animation:drift 3s ease-in-out infinite alternate} @keyframes drift{to{transform:translateX(40px)}}</style></head>
+<body><div class="spin"></div><div class="card" id="card">Hover me</div><button>Go</button><p class="drift">drifting</p>
+<script>(function loop(){requestAnimationFrame(loop)})();</script></body></html>

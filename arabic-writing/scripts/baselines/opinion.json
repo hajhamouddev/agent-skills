@@ -1,0 +1,97 @@
+{
+  "n_docs": 219,
+  "total_tokens": 147529,
+  "total_sentences": 5335,
+  "metrics": {
+    "sent_len_mean": {
+      "mean": 37.02,
+      "median": 32.5,
+      "p10": 17.04,
+      "p90": 64.24
+    },
+    "sent_len_median": {
+      "mean": 33.74,
+      "median": 29.5,
+      "p10": 13.8,
+      "p90": 59.0
+    },
+    "sent_len_p90": {
+      "mean": 62.44,
+      "median": 54.4,
+      "p10": 28.32,
+      "p90": 107.24
+    },
+    "sent_len_max": {
+      "mean": 87.24,
+      "median": 75,
+      "p10": 43.8,
+      "p90": 146.2
+    },
+    "pct_sent_under_10w": {
+      "mean": 14.88,
+      "median": 10.5,
+      "p10": 0.0,
+      "p90": 40.14
+    },
+    "pct_sent_over_25w": {
+      "mean": 56.28,
+      "median": 57.1,
+      "p10": 14.98,
+      "p90": 93.08
+    },
+    "pct_sent_over_30w": {
+      "mean": 47.6,
+      "median": 48.1,
+      "p10": 7.9,
+      "p90": 85.7
+    },
+    "sents_per_para_mean": {
+      "mean": 24.46,
+      "median": 17.0,
+      "p10": 7.0,
+      "p90": 47.2
+    },
+    "waw_initial_sent_pct": {
+      "mean": 23.42,
+      "median": 20.0,
+      "p10": 0.0,
+      "p90": 50.0
+    },
+    "heavy_connective_per_1k": {
+      "mean": 0.8,
+      "median": 0.0,
+      "p10": 0.0,
+      "p90": 2.42
+    },
+    "delete_list_per_1k": {
+      "mean": 0.09,
+      "median": 0.0,
+      "p10": 0.0,
+      "p90": 0.0
+    },
+    "analytic_passive_per_1k": {
+      "mean": 1.46,
+      "median": 0.0,
+      "p10": 0.0,
+      "p90": 4.66
+    },
+    "existential_per_1k": {
+      "mean": 1.21,
+      "median": 0.0,
+      "p10": 0.0,
+      "p90": 3.61
+    },
+    "pronoun_per_1k": {
+      "mean": 5.27,
+      "median": 4.1,
+      "p10": 0.0,
+      "p90": 11.65
+    },
+    "analytic_adverb_per_1k": {
+      "mean": 0.89,
+      "median": 0.0,
+      "p10": 0.0,
+      "p90": 2.74
+    }
+  }
+}

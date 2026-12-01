@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concepts: <project></title>
+<!--
+  Stop 1 board. Write one <article> per letter across all rounds (A–C, then D–F if round 2 ran),
+  copying the pattern below. The iframe shows the newest version of that letter (concept-X-r2.html
+  if a retry happened, else concept-X.html). Link the original when a revision exists, and paste the
+  critic's verdicts for the version shown. Concepts that pass go first.
+-->
+<style>
+  :root { color-scheme: light dark; --paper: #f5f5f3; --ink: #1c1c1c; }
+  @media (prefers-color-scheme: dark) { :root { --paper: #161616; --ink: #ececec; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; }
+  main { display: grid; gap: 3rem; padding: 2rem clamp(16px, 4vw, 48px); }
+  article { display: grid; gap: 1rem; }
+  iframe { inline-size: 100%; block-size: 80vh; border: 1px solid color-mix(in oklch, var(--ink) 20%, transparent); background: #fff; }
+  .verdicts { white-space: pre-wrap; font: .9rem/1.5 ui-monospace, monospace; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Pick a concept, combine two, or ask for a redraw</h1>
+
+  <!-- Pattern: one <article> per letter. Replace X, the file names and the comments. -->
+  <article data-letter="X">
+    <h2>X: <!-- name --> <small><!-- round 1 or 2; "revised" if this is -r2 --></small></h2>
+    <iframe src="concept-X-r2.html" title="Concept X card, newest version"></iframe>
+    <p>
+      <a href="concept-X-r2.html">Open X full screen</a>
+      <!-- Only when a revision exists: --> · <a href="concept-X.html">Original (first version)</a>
+    </p>
+    <div class="verdicts"><!-- critic verdicts for the version shown --></div>
+  </article>
+</main>
+</body>
+</html>

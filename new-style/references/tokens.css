@@ -1,0 +1,27 @@
+/* Lucy new style tokens. Contrast measured 2026-11-24 (WCAG 2): see the comments. */
+:root {
+  --bg: #F3EDE2; --card: #FFFCF6; --sunk: #E9E1D3; --line: #DED5C4;
+  --ink: #1C1A17;        /* 14.9 on bg */
+  --ink-2: #5C554B;      /* 6.3 on bg */
+  --acc: #17513A;        /* 7.9 on bg */
+  --acc-hover: #0F3B2A; --on-acc: #FFFCF6; /* 9.0 on acc */
+  --bad: #A63D2F;        /* 5.4 on bg */
+  --dot: #D9902B;        /* state dots and logo dot only, never text on beige */
+  /* big flat shapes only; text on them = --shape-ink */
+  --sh-green: #17513A; --sh-mint: #9FD8B6; --sh-saffron: #D9902B; --sh-terracotta: #C96F4A; --sh-blush: #E9C3B5;
+  --shape-ink: #1C1A17;  /* mint 10.7, saffron 6.6, terracotta 4.8, blush 10.7. Cream on terracotta is 3.5: large type only */
+  --r-s: 12px; --r-m: 20px; --r-l: 28px; --r-pill: 999px;
+  --sp: 8px; --gutter: clamp(16px, 4vw, 64px); --section: clamp(96px, 14vw, 200px);
+  --t-story: clamp(3.25rem, 8.4vw, 7.5rem); --t-hero: clamp(2.75rem, 7vw, 6.25rem); --t-h2: clamp(2rem, 4.4vw, 3.75rem);
+  --t-card: clamp(1.25rem, 1.8vw, 1.625rem); --t-body: clamp(1rem, 1.15vw, 1.125rem); --t-small: .875rem;
+  --spring: linear(0, .009, .035 2.1%, .141, .281 6.7%, .723 12.9%, .938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, .991, .977 51%, .974 53.8%, .975 57.1%, .997 69.8%, 1.003 76.9%, 1);
+  --ease: cubic-bezier(.2, .8, .2, 1); --d-tap: 140ms; --d-ui: 320ms; --d-scene: 900ms;
+}
+:root[data-theme='dark'] {
+  --bg: #0B0B0A; --card: #151513; --sunk: #1E1D1B; --line: #2A2926;
+  --ink: #F2EEE6;        /* 17.0 on bg */
+  --ink-2: #ADA79D;      /* 8.2 on bg, 7.0 on sunk */
+  --acc: #63C093;        /* 8.9 on bg */
+  --acc-hover: #7FD0A8; --on-acc: #07130D; /* 8.6 on acc */
+  --bad: #F08A78;        /* 8.1 on bg */
+}

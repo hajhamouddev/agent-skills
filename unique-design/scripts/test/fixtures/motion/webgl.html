@@ -1,0 +1,18 @@
+<!doctype html>
+<!-- A WebGL canvas drawn once (no loop): the capture tools must show it drawn and name the renderer. -->
+<html lang="en"><head><meta charset="utf-8"><title>WebGL</title>
+<style>body{margin:0;background:#101010}canvas{display:block;width:100vw;height:100vh}</style></head>
+<body><main><canvas id="c" aria-hidden="true"></canvas></main>
+<script>
+const c = document.getElementById('c'); c.width = innerWidth; c.height = innerHeight;
+const gl = c.getContext('webgl2', { preserveDrawingBuffer: true });
+const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); return o; };
+const p = gl.createProgram();
+gl.attachShader(p, sh(gl.VERTEX_SHADER, '#version 300 es\nin vec2 a; void main(){ gl_Position = vec4(a, 0., 1.); }'));
+gl.attachShader(p, sh(gl.FRAGMENT_SHADER, '#version 300 es\nprecision mediump float; out vec4 o; void main(){ o = vec4(.9, .6, .2, 1.); }'));
+gl.linkProgram(p); gl.useProgram(p);
+gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-.6, -.6, .6, -.6, 0, .7]), gl.STATIC_DRAW);
+gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+gl.clearColor(.06, .06, .07, 1); gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.TRIANGLES, 0, 3);
+</script></body></html>

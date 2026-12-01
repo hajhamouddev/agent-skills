@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reasoned loop</title>
+<!-- An art-directed loop with a written reason and a pause control: allowed (WCAG 2.2.2 is met by the button). -->
+<style>body{margin:0;font:18px/1.6 system-ui;padding:40px} .cube{width:60px;height:60px;background:#3a7;animation:breathe 3s ease-in-out infinite alternate} @keyframes breathe{to{transform:scale(1.06)}}
+.paused .cube{animation-play-state:paused} @media (prefers-reduced-motion:reduce){.cube{animation:none}}</style></head>
+<body><div class="cube" data-motion-reason="the mascot breathes: it is alive"></div>
+<button type="button" data-motion-pause onclick="document.body.classList.toggle('paused')">Pause motion</button></body></html>

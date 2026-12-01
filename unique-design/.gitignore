@@ -1,0 +1,6 @@
+.remember/
+.directory
+node_modules/
+.superpowers/
+eval-runs/
+evals/results/

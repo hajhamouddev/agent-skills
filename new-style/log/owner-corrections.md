@@ -1,0 +1,21 @@
+# Owner corrections (verbatim, newest first)
+- 2026-11-24 «لوسي ستور دايما مكتوبة بالانجليزي بكل اللغات» → wordmark is always "Lucy Store" (Latin, dir=ltr isolate), in ar, tr, en, alt text, titles, emails, apps.
+- 2026-11-24 «ايقونات المتاجر يلي بتنزل ما بدي اياها تنط بعدين و بدي حركتها اسهل و اسلسل و ايقونات احلة و دقة اعلى» → shapes come down once, settle softly, then stay calm; no bounce or hop, ever; only a slow breath and gentle drag.
+- 2026-11-24 design 2 (Labs spirit site + Stitch spirit dashboard): «ممتاز» → chosen direction, make it complete, checked several times, ready to upload.
+- 2026-11-24 «كلشي بخص التصميم… و التطبيقات و كل شي بدي اياه ب مهارة النمط الجديد» → single home rule.
+- 2026-11-24 «مافي بنفسجي هي خمري غامق» → colour as sold, check the live product before generating.
+- 2026-11-24 «بدي كلشي ب اعلى دقة» → crisp at 3x.
+- 2026-11-23 «شعار طلع هيك صغير» → merchant logos keep their ratio.
+- 2026-11-24 «بدي افضل شكل ممكن» → two review rounds before he sees anything.
+- 2026-11-24 «انا ما قلت ما بدي اخضر… ما بدي الخلفية تكون اخضر بس رجعيلي الشعار الاخضر الاساسي… النهاري بيج والليلي اسود» → law 1.
+- 2026-11-24 «بدي تكون حيوية اكتير من هيك و فيها موشن و شغلات تتحرك كانها حية» → law 2.
+- 2026-11-24 «مستوحى من labs.google كتير عجبني», dashboard from Stitch, apps from the dark feed concept → surfaces.
+- 2026-11-23 «ليش هيك صورتين» → never two copies of a photo, nothing cropped.
+- 2026-11-23 «ليش في فراغ هون» → no dead space; check global CSS leaks.
+- 2026-11-24 «سلس و خفيف ما بدي اي تجميد او تعليق او تقل» → lightness budget in motion.md.
+- 2026-11-24 «ما ح ننشر شي ل يكون كلشي جاهز» → no partial release of the new style.
+- 2026-11-24 «هاي الصفحة ما بدي يكون فيها سكرول بدي اياها على قد شاشة اللبتوب» → entry page = exactly one screen on laptop/desktop; check at real window sizes with browser zoom (1380x667, 1280x551), not only 1440x900.
+- 2026-11-24 «المواقع تناسب جميع احجام ومقاسات اللوجو… شو ما كان حجم الشعار» → media-and-voice.md logo rule: any ratio, any background, same visual area, plate when it clashes, 15-shape test matrix.
+- 2026-11-24 «اللوغو مشوه» (dark header: border stroke cut by the SVG edge, 3 different greens, raster fringe) → one vector only (assets/LucyLogo.astro): tile #14271F, L #F2EDE3, dot #D9912C, hairline INSIDE the edge on black; always zoom the logo day and night before showing.
+- 2026-11-24 «اي كبسة سجل ياخدو مباشر على سجل الان او جرب» → every sign-up CTA goes directly to sign-up, with a permanent click test.
+- 2026-11-24 «خلي اللغات مخفية… العملات نفس الشي… اللهجة السورية جوا اللغات… زبطي شاشة التسجيل» → one menu button each, dialect inside languages; auth screens in the same look (card Q1C).

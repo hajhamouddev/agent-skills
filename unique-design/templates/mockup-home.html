@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home mockup: <project></title>
+<!--
+  The home page as the visitor will see it: every section from concept.md §8, in order,
+  one <section data-section="..."> each, the value copied exactly from §8's Section column.
+  Static HTML and CSS only. Copy the :root tokens from specimen.html; reuse its component CSS.
+  Real copy from the client facts and approved strings, at real length. No lorem ipsum, no
+  invented facts. Where the build will have a 3D or animated signature, put a still of it at its
+  real size and position (a poster image or a CSS drawing), never an empty box.
+  Full content width at 1440 px; works at 390 px with no horizontal scroll.
+  Dark theme via ?theme=dark (the screenshot script also sets prefers-color-scheme: dark).
+-->
+<style>
+  :root {
+    color-scheme: light dark;
+    /* paste specimen.html :root tokens here */
+    --paper: oklch(96% 0.005 90);
+    --ink: oklch(22% 0.01 90);
+  }
+  :root[data-theme="dark"] { --paper: oklch(18% 0.005 90); --ink: oklch(92% 0.005 90); }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 1.125rem/1.6 system-ui, sans-serif; }
+</style>
+<script>
+  if (new URLSearchParams(location.search).get('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+</script>
+</head>
+<body>
+<header><!-- nav row from §5 --></header>
+<main>
+  <section data-section="<first §8 section>"><!-- the hero --></section>
+  <section data-section="<second §8 section>"></section>
+  <section data-section="<third §8 section>"></section>
+</main>
+<footer><!-- footer row from §5 --></footer>
+</body>
+</html>
